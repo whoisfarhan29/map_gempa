@@ -1,0 +1,8 @@
+<!-- Simpan di res/values/strings.xml -->
+<resources>
+    <string name="app_name">MapGempa</string>
+    <string name="menu_home">Beranda</string>
+    <string name="menu_history">History</string>
+    <string name="title_latest">Info Gempa Terbaru</string>
+    <string name="title_shakemap">Peta Guncangan</string>
+</resources>
